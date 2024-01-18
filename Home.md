@@ -17,8 +17,8 @@
 
 
 3. Wireframe de la pagina Register.php
+![Vota_Diagrama_de_Flux_register](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/b6bf9943-5800-4885-91ff-d6e0c79bc349)
 
-![Vota_Diagrama_de_Flux_register](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/be1e9d16-28e2-4d2d-9876-9a3bb6d6d8d2)
 
 4. Wireframe del Panell de L'Admin
 
