@@ -22,4 +22,4 @@
 
 4. Wireframe del Panell de L'Admin
 
-![Vota_Diagrama_de_Flux_Admin](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/753734f7-7f3d-4f8d-a72b-d2286d1be785)
+![Vota_Diagrama_de_Flux_Admin](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/0256f327-a3e2-4f13-9abd-43113cea90fe)
