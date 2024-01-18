@@ -9,11 +9,12 @@
 
 1. Wireframe del Panel de usuario:
 
-> Panel de usuario:
+> Panel de usuario (dashboard):
 
-![Panel de usuario drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/9d448104-b149-4fa6-b38e-980e0ca248eb)
+![Panel de usuario drawio (1)](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/d9d6bbab-2247-41e5-b9dc-a738cd72175c)
 
-> Encuesta:
+
+> Encuestas:
 
 ![vota drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/289dea88-b438-44e9-b6f1-552e9f032f81)
 
