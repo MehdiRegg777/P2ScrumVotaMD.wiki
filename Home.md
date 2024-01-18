@@ -1,4 +1,12 @@
-# Documentació del diagrames de flux i els _wireframes_
+# Documentació del diagrama de flux i els _wireframes_
 
 ![Vota_Diagrama_de_Flux_pagina](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/882c2020-05e2-4218-a1de-4bd076b77acb)
 
+
+## _wireframes_
+1. 
+
+2. 
+
+3.Wireframe de la pagina Register.php
+![Vota_Diagrama_de_Flux_register](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/be1e9d16-28e2-4d2d-9876-9a3bb6d6d8d2)
