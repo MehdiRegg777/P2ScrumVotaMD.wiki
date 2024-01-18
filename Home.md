@@ -9,7 +9,11 @@
 
 1. Wireframe del Panel de usuario:
 
-![dashboard](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/78617bed-2585-40c4-97f3-30971753b1c6)
+![Panel de usuario drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/9d448104-b149-4fa6-b38e-980e0ca248eb)
+
+> Encuesta:
+
+![vota drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/289dea88-b438-44e9-b6f1-552e9f032f81)
 
 
 2. Wireframe del Panel de Votos sin Login:
