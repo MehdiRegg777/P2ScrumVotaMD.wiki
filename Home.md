@@ -2,7 +2,7 @@
 
 ## _Diagrama de Flux_
 
-![Vota_Diagrama_de_Flux_pagina](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/882c2020-05e2-4218-a1de-4bd076b77acb)
+![Vota_Diagrama_de_Flux_pagina](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/531a6919-92b6-43a1-a098-a5ab88b52ae6)
 
 
 ## _wireframes_
