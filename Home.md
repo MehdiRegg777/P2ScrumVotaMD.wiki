@@ -9,7 +9,7 @@
 
 1. 
 
-![dashboard](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/00217975-52ec-422a-82ab-b1e9b1161f3a)
+![dashboard](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/78617bed-2585-40c4-97f3-30971753b1c6)
 
 
 2. 
