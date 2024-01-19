@@ -11,12 +11,11 @@
 
 > Panel de usuario (dashboard):
 
-![Panel de usuario drawio (1)](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/d9d6bbab-2247-41e5-b9dc-a738cd72175c)
-
+![Panel de usuario drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/ed5b76bd-7a08-4751-af42-13de62fa4eb5)
 
 > Encuestas:
 
-![vota drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/289dea88-b438-44e9-b6f1-552e9f032f81)
+![vota drawio](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/e70a5f1f-c145-4a13-a410-88e7cd7ca3a8)
 
 
 2. Wireframe del Panel de Votos sin Login:
