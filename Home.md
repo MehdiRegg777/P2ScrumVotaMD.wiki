@@ -37,7 +37,7 @@
 ![paletacolores](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/1e5ffcf3-69bd-45a3-9b4c-fd98f8f30cca)
 
 
-#Wireframe de la Base de Datos:
+# Wireframe de la Base de Datos:
 
 
 ![Captura de pantalla de 2024-01-24 17-58-16](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/46552f7a-ca0c-4c43-9d9c-e6acc31069fc)
