@@ -31,3 +31,15 @@
 4. Wireframe del Panel de L'Admin:
 
 ![Vota_Diagrama_de_Flux_Admin](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/119885034/0256f327-a3e2-4f13-9abd-43113cea90fe)
+
+# Paleta de colores:
+
+![paletacolores](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/1e5ffcf3-69bd-45a3-9b4c-fd98f8f30cca)
+
+
+#Wireframe de la Base de Datos:
+
+
+![Captura de pantalla de 2024-01-24 17-58-16](https://github.com/MehdiRegg777/P2ScrumVotaMD/assets/96047417/46552f7a-ca0c-4c43-9d9c-e6acc31069fc)
+
+
